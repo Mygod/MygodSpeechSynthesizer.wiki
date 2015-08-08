@@ -1,9 +1,9 @@
-### Google Translate TTS Engine (Online)
+### Google Translate TTS Engine
 * Compatible: `earcon` (Any [format supported by Android](http://developer.android.com/guide/appendix/media-formats.html))
 * Not tested: -
 * Incompatible: Everything else
 
-### Google Translate TTS Engine (Online) - Synthesize to file
+### Google Translate TTS Engine - Synthesize to file
 * Compatible: `earcon` (mp3)
 * Not tested: `earcon` (other formats)
 * Incompatible: Everything else
