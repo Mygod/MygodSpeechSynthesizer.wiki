@@ -13,6 +13,11 @@
 * Not tested: `earcon` (other formats)
 * Incompatible: Everything else
 
+### Google Text-to-Speech Engine (Android 5.0 and above)
+* Compatible: `cardinal,ordinal,decimal,fraction,digits,date,time,text,earcon` (wav)
+* Not tested: `telephone,measure,money,electronic,verbatim,earcon` (other formats)
+* Incompatible: Generic attributes
+
 ### Other Engines (Android 5.0 and above)
 Note: Some of the features might not be compatible according to the engine you chose.
 
