@@ -1,3 +1,1 @@
-TODO! :stuck_out_tongue:
-
-Oh, meanwhile, check out [this compatibility list](SsmlDroid%E2%84%A2-Compatibility)!
+Moved to [MygodSpeechSynthesizer-android](https://github.com/Mygod/MygodSpeechSynthesizer-android/wiki/SsmlDroid%E2%84%A2-User-Guidelines).
