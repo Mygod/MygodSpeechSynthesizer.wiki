@@ -1,4 +1,1 @@
-## What is SsmlDroid™
-SsmlDroid™ is short for Speech Synthesis Markup Language for Android. It's not exactly the same as SSML defined by W3C. See the differences below.
-
-TODO: Add a table here! :tongue: 
+Moved to [MygodSpeechSynthesizer-android](https://github.com/Mygod/MygodSpeechSynthesizer-android/wiki/Introducing-SsmlDroid%E2%84%A2).
