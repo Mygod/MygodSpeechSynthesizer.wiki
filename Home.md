@@ -1,7 +1,7 @@
 Welcome to the Mygod Speech Synthesizer wiki!
 
 ## Android
-This is actually quite a useful app. Besides that, it's also a demo for SsmlDroid™. Have fun using it.
+Moved to [MygodSpeechSynthesizer-android](https://github.com/Mygod/MygodSpeechSynthesizer-android/wiki).
 
 ## Windows
 This is a demo for Windows TTS APIs. Have fun using it.
